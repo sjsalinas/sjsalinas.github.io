@@ -286,6 +286,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
   letter-spacing: 0.04em;
 }
 .news-list li > span { min-width: 0; }
+.fun-list li { grid-template-columns: 132px 1fr; }
 
 /* ---------- technique tags ---------- */
 .tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
