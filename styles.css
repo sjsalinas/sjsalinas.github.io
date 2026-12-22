@@ -288,6 +288,37 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
 .news-list li > span { min-width: 0; }
 .fun-list li { grid-template-columns: 132px 1fr; }
 
+/* ---------- articles ---------- */
+.articles-list { list-style: none; margin: 0; padding: 0; }
+.articles-list li {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.97rem;
+}
+.articles-list a {
+  display: inline-block;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.articles-list a:hover { color: var(--text); text-decoration-color: var(--ember); }
+.articles-list a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.articles-list .article-meta {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.articles-list .why {
+  display: block;
+  margin-top: 8px;
+  max-width: 74ch;
+}
+
 /* ---------- technique tags ---------- */
 .tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
 .tags span {
